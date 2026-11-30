@@ -1,83 +1,72 @@
-<br clear="both">
+<a href="https://portfoliojotaj.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-escuro.svg">
+    <img alt="Janildo Júnior, ou Jota. Front-End Developer. Interfaces pensadas com cuidado, até o detalhe." src="./assets/banner-claro.svg" width="100%">
+  </picture>
+</a>
 
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=89&section=header&reversal=true&text=%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB%20Janildo%20Calu%C3%AAte%20De%20Farias%20J%C3%BAnior%20(JOTA)&fontSize=28&fontColor=FFFFFF&fontAlign=50&fontAlignY=75&rotate=0&stroke=-&strokeWidth=0&descAlign=50&descAlignY=50&textBg=false&color=random"  />
-</div>
+<p align="center">
+  <a href="https://portfoliojotaj.vercel.app"><b>Portfólio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/janildocfariasjunior/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:jjcalluete@gmail.com"><b>E-mail</b></a>
+</p>
 
-###
+### + (Sobre mim)
 
-<br clear="both">
+**Código não é só sintaxe, é a ponte entre ideias e pessoas reais.**
 
-<h3 align="center">Front-End Developer</h3>
+Sou desenvolvedor front-end e curso Sistemas de Informação. Trabalho com JavaScript, React e Angular, e também transito pelo back-end com Java, Spring Boot e Python. Ajudei a evoluir um ERP B2B com mais de 40 módulos e hoje apoio tecnologia educacional na Prefeitura do Paulista.
 
-###
+### + (Projetos selecionados)
 
-<p align="left">Sou um Desenvolvedor Front-End focado em criar aplicações web modernas, performáticas e intuitivas utilizando tecnologias como React, Angular, JavaScript, HTML, CSS e Tailwind. Minha jornada na tecnologia é pautada pela disciplina e resolução de problemas. Atualmente, trabalhei na Ômega Comércio Exterior, onde desenvolvi minhas habilidades de programação diariamente. Sou graduando em Sistemas de Informação pela UNINASSAU.</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/zjtech-pdv.webp" alt="Frente de caixa do ZJTech PDV" width="100%"><br>
+      <b>ZJTech PDV</b> · Freelance · em produção<br>
+      Ponto de venda local com estoque, caixa, impressão térmica e NFC-e em demonstração.<br>
+      <sub>TypeScript · React · Node.js · SQLite</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://motionstudiodesign.vercel.app"><img src="./assets/motion-studio.webp" alt="Editor do Motion Studio" width="100%"></a><br>
+      <b><a href="https://motionstudiodesign.vercel.app">Motion Studio</a></b> · Portfólio<br>
+      Editor visual de sites com camadas, timeline de animação e exportação.<br>
+      <sub>React · TypeScript · Web Animations API</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/EuJotaj/FinControl"><img src="./assets/fincontrol.webp" alt="Tela do FinControl" width="100%"></a><br>
+      <b><a href="https://github.com/EuJotaj/FinControl">FinControl</a></b> · Portfólio<br>
+      SaaS financeiro multi-tenant com pagamentos via MercadoPago.<br>
+      <sub>Angular · Java · Spring Boot</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/erp-b2b.webp" alt="Tela do ERP B2B" width="100%"><br>
+      <b>ERP B2B</b> · Profissional<br>
+      Contribuição para mais de 40 módulos de um ERP de comércio exterior.<br>
+      <sub>JavaScript · jQuery · APIs REST</sub>
+    </td>
+  </tr>
+</table>
 
-###
+### + (Stack)
 
-<br clear="both">
+| | |
+|:--|:--|
+| **Front-end** | React · TypeScript · JavaScript · Angular · HTML5 · CSS3 · Tailwind CSS |
+| **Back-end** | Java · Spring Boot · Python |
+| **Ferramentas** | Git · GitHub |
+| **Estudando** | Cloud com AWS |
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=eujotaj.eujotaj&"  />
-</div>
+### + (Trajetória)
 
-###
+| | | |
+|:--|:--|:--|
+| **2026 → agora** | Estagiário em Suporte MAKER | Prefeitura da Cidade do Paulista |
+| **2026 → 2027** | Cloud Computing com AWS | Projeto Start · Rede Cidadã |
+| **→ 2028** | Bacharelado em Sistemas de Informação | UNINASSAU |
+| **2025 → 2026** | Desenvolvedor Front-End | Ômega Comércio Exterior & Logística |
+| **2024 → 2025** | Soldado de Comunicações & Redes | Exército Brasileiro |
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" height="61" alt="html5 logo"  />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" height="61" alt="css logo"  />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" height="61" alt="javascript logo"  />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" height="61" alt="typescript logo"  />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-plain.svg" height="61" alt="angularjs logo"  />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="61" alt="react logo"  />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="61" alt="python logo"  />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="61" alt="tailwindcss logo"  />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="61" alt="github logo"  />
-</div>
-
-###
-
-<div align="center">
-  <a href="linkedin.com/in/janildocfariasjunior" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="68" height="58" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.instagram.com/real_jotaj/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="68" height="58" alt="instagram logo"  />
-  </a>
-</div>
-
-###
-
-<div align="center">
-  <a href="jjcalluete@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=jjcalluete@gmail.com&logo=microsoft-outlook&label=&color=0078D4&logoColor=white&labelColor=&style=for-the-badge" height="34" alt="microsoft-outlook logo"  />
-  </a>
-  <a href="https://portfoliojotaj.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=PORTFOLIO&logo=twitter&label=&color=red&logoColor=&labelColor=&style=for-the-badge" height="34" alt="twitter logo"  />
-  </a>
-</div>
-
-###
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=eujotaj&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-</div>
-
-###
-
-<picture align="center">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juaozinh1/juaozinh1/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/juaozinh1/juaozinh1/output/github-contribution-grid-snake-dark.svg">
-  <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/juaozinh1/juaozinh1/output/github-contribution-grid-snake.svg">
-</picture>
-
-###
+<p align="center"><br><b>Tem um projeto em mente?</b> <a href="mailto:jjcalluete@gmail.com">Vamos criar juntos.</a></p>
