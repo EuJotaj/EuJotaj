@@ -11,11 +11,13 @@
   <a href="mailto:jjcalluete@gmail.com"><b>E-mail</b></a>
 </p>
 
+<p align="center">🟢 <b>Aberto a freelances</b> · sites, sistemas e interfaces sob medida</p>
+
 ### + (Sobre mim)
 
 **Código não é só sintaxe, é a ponte entre ideias e pessoas reais.**
 
-Sou desenvolvedor front-end e curso Sistemas de Informação. Trabalho com JavaScript, React e Angular, e também transito pelo back-end com Java, Spring Boot e Python. Ajudei a evoluir um ERP B2B com mais de 40 módulos e hoje apoio tecnologia educacional na Prefeitura do Paulista.
+Sou desenvolvedor front-end e curso Sistemas de Informação. Trabalho com JavaScript, React e Angular, e também transito pelo back-end com Java, Spring Boot e Python. Ajudei a evoluir um ERP B2B com mais de 40 módulos e hoje apoio tecnologia educacional na Prefeitura do Paulista. Também atuo como freelancer.
 
 ### + (Projetos selecionados)
 
@@ -63,6 +65,7 @@ Sou desenvolvedor front-end e curso Sistemas de Informação. Trabalho com JavaS
 
 | | | |
 |:--|:--|:--|
+| **Atualmente** | Desenvolvedor Freelancer | Projetos sob demanda, como o ZJTech PDV |
 | **2026 → agora** | Estagiário em Suporte MAKER | Prefeitura da Cidade do Paulista |
 | **2026 → 2027** | Cloud Computing com AWS | Projeto Start · Rede Cidadã |
 | **→ 2028** | Bacharelado em Sistemas de Informação | UNINASSAU |
