@@ -32,7 +32,7 @@ Sou desenvolvedor front-end e curso Sistemas de Informação. Trabalho com JavaS
     <td width="50%" valign="top">
       <a href="https://motionstudiodesign.vercel.app"><img src="./assets/motion-studio.webp" alt="Editor do Motion Studio" width="100%"></a><br>
       <b><a href="https://motionstudiodesign.vercel.app">Motion Studio</a></b> · Portfólio<br>
-      Editor visual de sites com camadas, timeline de animação e exportação.<br>
+      Editor visual de sites com timeline de animação, 223 React Bits e exportação para o Figma.<br>
       <sub>React · TypeScript · Web Animations API</sub>
     </td>
   </tr>
