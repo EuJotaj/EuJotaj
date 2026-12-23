@@ -23,11 +23,19 @@ Sou desenvolvedor front-end e curso Sistemas de Informação. Trabalho com JavaS
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <img src="./assets/zjtech-pdv.webp" alt="ZJTech PDV nas versões web e nativa para Windows" width="100%"><br>
       <b>ZJTech PDV</b> · Freelance<br>
       Um ponto de venda, duas versões: web, com tudo no navegador, e nativa para Windows (pré-lançamento), com aplicativos de Caixa e Gestão.<br>
       <sub>Web: React · TypeScript · Node.js · SQLite<br>Nativa: C# · .NET 10 · WPF · SQLite</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://zj-landing.vercel.app"><img src="./assets/zj-solutions.webp" alt="Abertura da landing page da ZJ Solutions" width="100%"></a><br>
+      <b><a href="https://zj-landing.vercel.app">ZJ Solutions landing page</a></b> · Profissional<br>
+      Landing de placas NFC com uma placa 3D que acompanha a rolagem até o pedido pelo WhatsApp. Coautor.<br>
+      <sub>React · TypeScript · Three.js · GSAP</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://motionstudiodesign.vercel.app"><img src="./assets/motion-studio.webp" alt="Editor do Motion Studio" width="100%"></a><br>
